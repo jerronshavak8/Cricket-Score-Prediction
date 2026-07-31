@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CricPulse — Live Cricket Scores</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏏</text></svg>">
+</head>
+<body>
+
+<!-- ─────────────────────────────── top bar ─────────────────────────────── -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark">🏏</span>
+      <span class="brand-text">Cric<b>Pulse</b></span>
+    </a>
+
+    <nav class="topnav" id="status-filters">
+      <button class="topnav-item active" data-status="all">Home</button>
+      <button class="topnav-item" data-status="live">
+        Live <span class="live-count" id="live-count">0</span>
+      </button>
+      <button class="topnav-item" data-status="upcoming">Upcoming</button>
+      <button class="topnav-item" data-status="completed">Results</button>
+    </nav>
+
+    <div class="topbar-right">
+      <input id="search" class="search" type="search"
+             placeholder="Search team, series or ground" autocomplete="off">
+      <div class="conn" id="conn" title="Live connection status">
+        <span id="conn-dot" class="dot connecting"></span>
+        <span id="conn-label">connecting</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ─────────────────────────────── body ────────────────────────────────── -->
+<div class="shell">
+
+  <!-- left rail: competitions -->
+  <aside class="rail" id="rail">
+    <div class="rail-head">
+      <h2>Series</h2>
+      <button class="rail-clear" id="rail-clear" hidden>Clear</button>
+    </div>
+    <div class="rail-list" id="rail-list"></div>
+
+    <div class="rail-head" style="margin-top:18px">
+      <h2>Level</h2>
+    </div>
+    <div class="chips" id="level-filters">
+      <button class="chip active" data-level="all">All</button>
+      <button class="chip" data-level="international">Intl</button>
+      <button class="chip" data-level="league">League</button>
+      <button class="chip" data-level="domestic">Domestic</button>
+    </div>
+  </aside>
+
+  <!-- centre: matches -->
+  <main class="main">
+    <div class="section-head">
+      <h1 id="section-title">Live &amp; Upcoming Matches</h1>
+      <span class="section-meta" id="section-meta"></span>
+    </div>
+    <div id="match-list" class="match-list">
+      <div class="skeleton-wrap">
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- right rail: at a glance -->
+  <aside class="rail rail-right">
+    <div class="rail-head"><h2>Feed status</h2></div>
+    <div class="panel-lite" id="feed-status"></div>
+    <div class="rail-head" style="margin-top:18px"><h2>Today</h2></div>
+    <div class="panel-lite" id="today-list"></div>
+  </aside>
+</div>
+
+<!-- ───────────────────────────── match detail ──────────────────────────── -->
+<div id="drawer-backdrop" class="drawer-backdrop hidden">
+  <aside id="drawer" class="drawer" role="dialog" aria-modal="true">
+    <button id="drawer-close" class="drawer-close" aria-label="Close">&times;</button>
+    <div id="drawer-head" class="drawer-head"></div>
+    <div class="drawer-tabs" id="drawer-tabs">
+      <button class="dtab active" data-tab="overview">Info</button>
+      <button class="dtab" data-tab="commentary">Commentary</button>
+      <button class="dtab" data-tab="scorecard">Scorecard</button>
+      <button class="dtab" data-tab="squads">Squads</button>
+      <button class="dtab" data-tab="toss">Toss</button>
+      <button class="dtab" data-tab="conditions">Pitch &amp; Weather</button>
+      <button class="dtab" data-tab="winner">Win Probability</button>
+      <button class="dtab" data-tab="info">Feeds</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

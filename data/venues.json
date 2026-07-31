@@ -1,0 +1,1332 @@
+{
+  "_note": "Curated venue priors: coordinates are real (used for the Open-Meteo weather lookup); pitch/dew/par values are informed starting points that app/history.py overrides with observed numbers wherever the loaded historical dataset has enough matches for that ground. Aliases let messy provider venue strings resolve to the right entry.",
+  "_schema": {
+    "pitch": "flat | batting | balanced | pace | green | spin | slow",
+    "dew_risk": "0-1 likelihood of meaningful evening dew, which favours chasing",
+    "par": "typical competitive first-innings total by format",
+    "bat_first_win_pct": "baseline share of matches won by the side batting first"
+  },
+  "venues": {
+    "Eden Gardens, Kolkata": {
+      "lat": 22.5646,
+      "lon": 88.3433,
+      "city": "Kolkata",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "balanced",
+      "dew_risk": 0.75,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 9,
+      "par": {
+        "T20": 175,
+        "ODI": 285,
+        "Test": 330
+      },
+      "bat_first_win_pct": 46,
+      "aliases": [
+        "Eden Gardens",
+        "Eden Gardens, Kolkata, India"
+      ]
+    },
+    "Wankhede Stadium, Mumbai": {
+      "lat": 18.9389,
+      "lon": 72.8258,
+      "city": "Mumbai",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "batting",
+      "dew_risk": 0.85,
+      "floodlights": true,
+      "boundary": "small",
+      "altitude_m": 11,
+      "par": {
+        "T20": 190,
+        "ODI": 300,
+        "Test": 340
+      },
+      "bat_first_win_pct": 42,
+      "aliases": [
+        "Wankhede Stadium",
+        "Wankhede Stadium, Mumbai, India"
+      ]
+    },
+    "M. Chinnaswamy Stadium, Bengaluru": {
+      "lat": 12.9788,
+      "lon": 77.5996,
+      "city": "Bengaluru",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "flat",
+      "dew_risk": 0.6,
+      "floodlights": true,
+      "boundary": "small",
+      "altitude_m": 920,
+      "par": {
+        "T20": 200,
+        "ODI": 310,
+        "Test": 345
+      },
+      "bat_first_win_pct": 45,
+      "aliases": [
+        "M Chinnaswamy Stadium",
+        "M.Chinnaswamy Stadium",
+        "M Chinnaswamy Stadium, Bengaluru",
+        "Chinnaswamy Stadium, Bangalore"
+      ]
+    },
+    "Narendra Modi Stadium, Ahmedabad": {
+      "lat": 23.0919,
+      "lon": 72.5975,
+      "city": "Ahmedabad",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "balanced",
+      "dew_risk": 0.55,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 53,
+      "par": {
+        "T20": 172,
+        "ODI": 280,
+        "Test": 325
+      },
+      "bat_first_win_pct": 52,
+      "aliases": [
+        "Narendra Modi Stadium",
+        "Sardar Patel Stadium, Motera",
+        "Narendra Modi Stadium, Motera"
+      ]
+    },
+    "M. A. Chidambaram Stadium, Chennai": {
+      "lat": 13.0627,
+      "lon": 80.2793,
+      "city": "Chennai",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "spin",
+      "dew_risk": 0.5,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 6,
+      "par": {
+        "T20": 168,
+        "ODI": 270,
+        "Test": 300
+      },
+      "bat_first_win_pct": 55,
+      "aliases": [
+        "MA Chidambaram Stadium",
+        "M.A. Chidambaram Stadium",
+        "MA Chidambaram Stadium, Chepauk",
+        "Chepauk"
+      ]
+    },
+    "Arun Jaitley Stadium, Delhi": {
+      "lat": 28.6379,
+      "lon": 77.2432,
+      "city": "Delhi",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "batting",
+      "dew_risk": 0.65,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 216,
+      "par": {
+        "T20": 185,
+        "ODI": 290,
+        "Test": 320
+      },
+      "bat_first_win_pct": 44,
+      "aliases": [
+        "Arun Jaitley Stadium",
+        "Feroz Shah Kotla",
+        "Arun Jaitley Stadium, Feroz Shah Kotla"
+      ]
+    },
+    "Rajiv Gandhi International Stadium, Hyderabad": {
+      "lat": 17.4065,
+      "lon": 78.5504,
+      "city": "Hyderabad",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "batting",
+      "dew_risk": 0.6,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 542,
+      "par": {
+        "T20": 188,
+        "ODI": 295,
+        "Test": 330
+      },
+      "bat_first_win_pct": 46,
+      "aliases": [
+        "Rajiv Gandhi International Stadium",
+        "Rajiv Gandhi International Stadium, Uppal"
+      ]
+    },
+    "Punjab Cricket Association Stadium, Mohali": {
+      "lat": 30.6913,
+      "lon": 76.7376,
+      "city": "Mohali",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "pace",
+      "dew_risk": 0.7,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 316,
+      "par": {
+        "T20": 180,
+        "ODI": 288,
+        "Test": 325
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "PCA Stadium, Mohali",
+        "IS Bindra Stadium, Mohali",
+        "Punjab Cricket Association IS Bindra Stadium"
+      ]
+    },
+    "Sawai Mansingh Stadium, Jaipur": {
+      "lat": 26.8931,
+      "lon": 75.8028,
+      "city": "Jaipur",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "balanced",
+      "dew_risk": 0.6,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 431,
+      "par": {
+        "T20": 172,
+        "ODI": 278,
+        "Test": 315
+      },
+      "bat_first_win_pct": 49,
+      "aliases": [
+        "Sawai Mansingh Stadium"
+      ]
+    },
+    "Ekana Cricket Stadium, Lucknow": {
+      "lat": 26.79,
+      "lon": 81.03,
+      "city": "Lucknow",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "slow",
+      "dew_risk": 0.6,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 123,
+      "par": {
+        "T20": 165,
+        "ODI": 270,
+        "Test": 310
+      },
+      "bat_first_win_pct": 53,
+      "aliases": [
+        "BRSABV Ekana Cricket Stadium",
+        "Ekana Sports City",
+        "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium"
+      ]
+    },
+    "Vidarbha CA Stadium, Nagpur": {
+      "lat": 21.0206,
+      "lon": 79.0089,
+      "city": "Nagpur",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "pitch": "spin",
+      "dew_risk": 0.45,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 310,
+      "par": {
+        "T20": 165,
+        "ODI": 268,
+        "Test": 300
+      },
+      "bat_first_win_pct": 56,
+      "aliases": [
+        "Vidarbha Cricket Association Stadium",
+        "VCA Stadium, Jamtha",
+        "Vidarbha Cricket Association Stadium, Jamtha"
+      ]
+    },
+    "Lord's, London": {
+      "lat": 51.5294,
+      "lon": -0.1729,
+      "city": "London",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "green",
+      "dew_risk": 0.2,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 30,
+      "par": {
+        "T20": 165,
+        "ODI": 268,
+        "Test": 315
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "Lord's",
+        "Lords",
+        "Lord's Cricket Ground"
+      ]
+    },
+    "The Oval, London": {
+      "lat": 51.4816,
+      "lon": -0.115,
+      "city": "London",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "balanced",
+      "dew_risk": 0.25,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 8,
+      "par": {
+        "T20": 172,
+        "ODI": 285,
+        "Test": 330
+      },
+      "bat_first_win_pct": 50,
+      "aliases": [
+        "Kennington Oval",
+        "The Oval",
+        "Kia Oval"
+      ]
+    },
+    "Old Trafford, Manchester": {
+      "lat": 53.4568,
+      "lon": -2.287,
+      "city": "Manchester",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "pace",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 35,
+      "par": {
+        "T20": 168,
+        "ODI": 270,
+        "Test": 310
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "Emirates Old Trafford",
+        "Old Trafford"
+      ]
+    },
+    "Edgbaston, Birmingham": {
+      "lat": 52.4558,
+      "lon": -1.9026,
+      "city": "Birmingham",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "pace",
+      "dew_risk": 0.28,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 140,
+      "par": {
+        "T20": 175,
+        "ODI": 288,
+        "Test": 320
+      },
+      "bat_first_win_pct": 49,
+      "aliases": [
+        "Edgbaston",
+        "Edgbaston Cricket Ground"
+      ]
+    },
+    "Headingley, Leeds": {
+      "lat": 53.8175,
+      "lon": -1.5822,
+      "city": "Leeds",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "green",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 70,
+      "par": {
+        "T20": 165,
+        "ODI": 265,
+        "Test": 300
+      },
+      "bat_first_win_pct": 45,
+      "aliases": [
+        "Headingley",
+        "Headingley Carnegie",
+        "Emerald Headingley"
+      ]
+    },
+    "Trent Bridge, Nottingham": {
+      "lat": 52.9375,
+      "lon": -1.132,
+      "city": "Nottingham",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "batting",
+      "dew_risk": 0.28,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 24,
+      "par": {
+        "T20": 180,
+        "ODI": 300,
+        "Test": 330
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "Trent Bridge",
+        "Trent Bridge, Nottingham, England"
+      ]
+    },
+    "County Ground, Hove": {
+      "lat": 50.8302,
+      "lon": -0.1596,
+      "city": "Hove",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "green",
+      "dew_risk": 0.35,
+      "floodlights": true,
+      "boundary": "small",
+      "altitude_m": 30,
+      "par": {
+        "T20": 178,
+        "ODI": 280,
+        "Test": 320
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "County Ground, Hove",
+        "The 1st Central County Ground",
+        "County Ground"
+      ]
+    },
+    "Melbourne Cricket Ground": {
+      "lat": -37.82,
+      "lon": 144.9834,
+      "city": "Melbourne",
+      "country": "Australia",
+      "tz": "Australia/Melbourne",
+      "pitch": "balanced",
+      "dew_risk": 0.4,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 30,
+      "par": {
+        "T20": 160,
+        "ODI": 270,
+        "Test": 315
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "MCG",
+        "Melbourne Cricket Ground, Melbourne"
+      ]
+    },
+    "Sydney Cricket Ground": {
+      "lat": -33.8915,
+      "lon": 151.2247,
+      "city": "Sydney",
+      "country": "Australia",
+      "tz": "Australia/Sydney",
+      "pitch": "spin",
+      "dew_risk": 0.45,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 25,
+      "par": {
+        "T20": 165,
+        "ODI": 272,
+        "Test": 320
+      },
+      "bat_first_win_pct": 52,
+      "aliases": [
+        "SCG",
+        "Sydney Cricket Ground, Sydney"
+      ]
+    },
+    "Adelaide Oval": {
+      "lat": -34.9155,
+      "lon": 138.596,
+      "city": "Adelaide",
+      "country": "Australia",
+      "tz": "Australia/Adelaide",
+      "pitch": "balanced",
+      "dew_risk": 0.4,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 50,
+      "par": {
+        "T20": 168,
+        "ODI": 278,
+        "Test": 325
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "Adelaide Oval, Adelaide"
+      ]
+    },
+    "The Gabba, Brisbane": {
+      "lat": -27.4858,
+      "lon": 153.0381,
+      "city": "Brisbane",
+      "country": "Australia",
+      "tz": "Australia/Brisbane",
+      "pitch": "pace",
+      "dew_risk": 0.5,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 15,
+      "par": {
+        "T20": 165,
+        "ODI": 272,
+        "Test": 310
+      },
+      "bat_first_win_pct": 50,
+      "aliases": [
+        "Brisbane Cricket Ground",
+        "Woolloongabba",
+        "The Gabba",
+        "Brisbane Cricket Ground, Woolloongabba"
+      ]
+    },
+    "Optus Stadium, Perth": {
+      "lat": -31.9505,
+      "lon": 115.889,
+      "city": "Perth",
+      "country": "Australia",
+      "tz": "Australia/Perth",
+      "pitch": "pace",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 5,
+      "par": {
+        "T20": 170,
+        "ODI": 280,
+        "Test": 320
+      },
+      "bat_first_win_pct": 52,
+      "aliases": [
+        "Perth Stadium",
+        "Optus Stadium"
+      ]
+    },
+    "WACA Ground, Perth": {
+      "lat": -31.96,
+      "lon": 115.8797,
+      "city": "Perth",
+      "country": "Australia",
+      "tz": "Australia/Perth",
+      "pitch": "pace",
+      "dew_risk": 0.28,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 5,
+      "par": {
+        "T20": 172,
+        "ODI": 285,
+        "Test": 325
+      },
+      "bat_first_win_pct": 53,
+      "aliases": [
+        "W.A.C.A. Ground",
+        "WACA Ground",
+        "Western Australia Cricket Association Ground"
+      ]
+    },
+    "Bellerive Oval, Hobart": {
+      "lat": -42.8774,
+      "lon": 147.373,
+      "city": "Hobart",
+      "country": "Australia",
+      "tz": "Australia/Hobart",
+      "pitch": "pace",
+      "dew_risk": 0.45,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 5,
+      "par": {
+        "T20": 168,
+        "ODI": 270,
+        "Test": 305
+      },
+      "bat_first_win_pct": 46,
+      "aliases": [
+        "Bellerive Oval",
+        "Blundstone Arena",
+        "Bellerive Oval, Hobart, Tasmania"
+      ]
+    },
+    "Eden Park, Auckland": {
+      "lat": -36.8748,
+      "lon": 174.7448,
+      "city": "Auckland",
+      "country": "New Zealand",
+      "tz": "Pacific/Auckland",
+      "pitch": "batting",
+      "dew_risk": 0.5,
+      "floodlights": true,
+      "boundary": "small",
+      "altitude_m": 30,
+      "par": {
+        "T20": 185,
+        "ODI": 285,
+        "Test": 300
+      },
+      "bat_first_win_pct": 46,
+      "aliases": [
+        "Eden Park",
+        "Eden Park, Auckland, New Zealand"
+      ]
+    },
+    "Basin Reserve, Wellington": {
+      "lat": -41.3016,
+      "lon": 174.7823,
+      "city": "Wellington",
+      "country": "New Zealand",
+      "tz": "Pacific/Auckland",
+      "pitch": "green",
+      "dew_risk": 0.35,
+      "floodlights": false,
+      "boundary": "medium",
+      "altitude_m": 25,
+      "par": {
+        "T20": 160,
+        "ODI": 262,
+        "Test": 300
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "Basin Reserve",
+        "Basin Reserve, Wellington"
+      ]
+    },
+    "Hagley Oval, Christchurch": {
+      "lat": -43.5333,
+      "lon": 172.6167,
+      "city": "Christchurch",
+      "country": "New Zealand",
+      "tz": "Pacific/Auckland",
+      "pitch": "green",
+      "dew_risk": 0.4,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 20,
+      "par": {
+        "T20": 165,
+        "ODI": 268,
+        "Test": 305
+      },
+      "bat_first_win_pct": 45,
+      "aliases": [
+        "Hagley Oval"
+      ]
+    },
+    "Newlands, Cape Town": {
+      "lat": -33.9724,
+      "lon": 18.4608,
+      "city": "Cape Town",
+      "country": "South Africa",
+      "tz": "Africa/Johannesburg",
+      "pitch": "pace",
+      "dew_risk": 0.4,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 25,
+      "par": {
+        "T20": 162,
+        "ODI": 268,
+        "Test": 300
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "Newlands",
+        "Newlands Cricket Ground",
+        "Newlands, Cape Town, South Africa"
+      ]
+    },
+    "Wanderers Stadium, Johannesburg": {
+      "lat": -26.1258,
+      "lon": 28.057,
+      "city": "Johannesburg",
+      "country": "South Africa",
+      "tz": "Africa/Johannesburg",
+      "pitch": "pace",
+      "dew_risk": 0.35,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 1753,
+      "par": {
+        "T20": 180,
+        "ODI": 295,
+        "Test": 330
+      },
+      "bat_first_win_pct": 49,
+      "aliases": [
+        "The Wanderers Stadium",
+        "New Wanderers Stadium",
+        "Wanderers"
+      ]
+    },
+    "SuperSport Park, Centurion": {
+      "lat": -25.85,
+      "lon": 28.19,
+      "city": "Centurion",
+      "country": "South Africa",
+      "tz": "Africa/Johannesburg",
+      "pitch": "pace",
+      "dew_risk": 0.4,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 1400,
+      "par": {
+        "T20": 175,
+        "ODI": 288,
+        "Test": 320
+      },
+      "bat_first_win_pct": 51,
+      "aliases": [
+        "SuperSport Park",
+        "Centurion Park"
+      ]
+    },
+    "Kingsmead, Durban": {
+      "lat": -29.85,
+      "lon": 31.03,
+      "city": "Durban",
+      "country": "South Africa",
+      "tz": "Africa/Johannesburg",
+      "pitch": "spin",
+      "dew_risk": 0.7,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 5,
+      "par": {
+        "T20": 160,
+        "ODI": 262,
+        "Test": 295
+      },
+      "bat_first_win_pct": 45,
+      "aliases": [
+        "Kingsmead",
+        "Kingsmead, Durban"
+      ]
+    },
+    "Buffalo Park, East London": {
+      "lat": -33.0086,
+      "lon": 27.9089,
+      "city": "East London",
+      "country": "South Africa",
+      "tz": "Africa/Johannesburg",
+      "pitch": "balanced",
+      "dew_risk": 0.5,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 20,
+      "par": {
+        "T20": 162,
+        "ODI": 265,
+        "Test": 300
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "Buffalo Park",
+        "Buffalo Park, East London"
+      ]
+    },
+    "Gaddafi Stadium, Lahore": {
+      "lat": 31.5133,
+      "lon": 74.333,
+      "city": "Lahore",
+      "country": "Pakistan",
+      "tz": "Asia/Karachi",
+      "pitch": "flat",
+      "dew_risk": 0.7,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 217,
+      "par": {
+        "T20": 180,
+        "ODI": 292,
+        "Test": 340
+      },
+      "bat_first_win_pct": 44,
+      "aliases": [
+        "Gaddafi Stadium",
+        "Gaddafi Stadium, Lahore, Pakistan"
+      ]
+    },
+    "National Stadium, Karachi": {
+      "lat": 24.8924,
+      "lon": 67.0652,
+      "city": "Karachi",
+      "country": "Pakistan",
+      "tz": "Asia/Karachi",
+      "pitch": "balanced",
+      "dew_risk": 0.65,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 15,
+      "par": {
+        "T20": 175,
+        "ODI": 285,
+        "Test": 335
+      },
+      "bat_first_win_pct": 46,
+      "aliases": [
+        "National Stadium",
+        "National Bank Stadium",
+        "National Stadium, Karachi"
+      ]
+    },
+    "Rawalpindi Cricket Stadium": {
+      "lat": 33.6489,
+      "lon": 73.0733,
+      "city": "Rawalpindi",
+      "country": "Pakistan",
+      "tz": "Asia/Karachi",
+      "pitch": "flat",
+      "dew_risk": 0.6,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 508,
+      "par": {
+        "T20": 178,
+        "ODI": 295,
+        "Test": 360
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "Rawalpindi Cricket Stadium, Rawalpindi"
+      ]
+    },
+    "Multan Cricket Stadium": {
+      "lat": 30.2222,
+      "lon": 71.5,
+      "city": "Multan",
+      "country": "Pakistan",
+      "tz": "Asia/Karachi",
+      "pitch": "spin",
+      "dew_risk": 0.5,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 122,
+      "par": {
+        "T20": 172,
+        "ODI": 285,
+        "Test": 340
+      },
+      "bat_first_win_pct": 50,
+      "aliases": [
+        "Multan Cricket Stadium, Multan"
+      ]
+    },
+    "SSC Ground, Colombo": {
+      "lat": 6.9006,
+      "lon": 79.8653,
+      "city": "Colombo",
+      "country": "Sri Lanka",
+      "tz": "Asia/Colombo",
+      "pitch": "spin",
+      "dew_risk": 0.6,
+      "floodlights": false,
+      "boundary": "medium",
+      "altitude_m": 7,
+      "par": {
+        "T20": 160,
+        "ODI": 258,
+        "Test": 320
+      },
+      "bat_first_win_pct": 53,
+      "aliases": [
+        "Sinhalese Sports Club Ground",
+        "SSC",
+        "Sinhalese Sports Club Ground, Colombo"
+      ]
+    },
+    "R. Premadasa Stadium, Colombo": {
+      "lat": 6.9271,
+      "lon": 79.879,
+      "city": "Colombo",
+      "country": "Sri Lanka",
+      "tz": "Asia/Colombo",
+      "pitch": "slow",
+      "dew_risk": 0.75,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 5,
+      "par": {
+        "T20": 158,
+        "ODI": 250,
+        "Test": 300
+      },
+      "bat_first_win_pct": 44,
+      "aliases": [
+        "R Premadasa Stadium",
+        "R.Premadasa Stadium, Khettarama",
+        "Premadasa Stadium"
+      ]
+    },
+    "Pallekele International Cricket Stadium": {
+      "lat": 7.2777,
+      "lon": 80.69,
+      "city": "Kandy",
+      "country": "Sri Lanka",
+      "tz": "Asia/Colombo",
+      "pitch": "balanced",
+      "dew_risk": 0.55,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 500,
+      "par": {
+        "T20": 165,
+        "ODI": 262,
+        "Test": 310
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "Pallekele International Cricket Stadium, Kandy",
+        "Muttiah Muralitharan Stadium"
+      ]
+    },
+    "Sher-e-Bangla Stadium, Dhaka": {
+      "lat": 23.8069,
+      "lon": 90.3628,
+      "city": "Dhaka",
+      "country": "Bangladesh",
+      "tz": "Asia/Dhaka",
+      "pitch": "slow",
+      "dew_risk": 0.7,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 8,
+      "par": {
+        "T20": 150,
+        "ODI": 245,
+        "Test": 295
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "Shere Bangla National Stadium",
+        "Sher-e-Bangla National Cricket Stadium",
+        "Shere Bangla National Stadium, Mirpur"
+      ]
+    },
+    "Kensington Oval, Barbados": {
+      "lat": 13.1073,
+      "lon": -59.6194,
+      "city": "Bridgetown",
+      "country": "West Indies",
+      "tz": "America/Barbados",
+      "pitch": "balanced",
+      "dew_risk": 0.5,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 3,
+      "par": {
+        "T20": 158,
+        "ODI": 258,
+        "Test": 300
+      },
+      "bat_first_win_pct": 49,
+      "aliases": [
+        "Kensington Oval",
+        "Kensington Oval, Bridgetown, Barbados"
+      ]
+    },
+    "Queen's Park Oval, Trinidad": {
+      "lat": 10.6667,
+      "lon": -61.525,
+      "city": "Port of Spain",
+      "country": "West Indies",
+      "tz": "America/Port_of_Spain",
+      "pitch": "spin",
+      "dew_risk": 0.55,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 15,
+      "par": {
+        "T20": 152,
+        "ODI": 250,
+        "Test": 295
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "Queen's Park Oval",
+        "Queen's Park Oval, Port of Spain, Trinidad"
+      ]
+    },
+    "Providence Stadium, Guyana": {
+      "lat": 6.69,
+      "lon": -58.19,
+      "city": "Georgetown",
+      "country": "West Indies",
+      "tz": "America/Guyana",
+      "pitch": "spin",
+      "dew_risk": 0.6,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 5,
+      "par": {
+        "T20": 150,
+        "ODI": 245,
+        "Test": 290
+      },
+      "bat_first_win_pct": 46,
+      "aliases": [
+        "Providence Stadium",
+        "Guyana National Stadium",
+        "Providence Stadium, Guyana"
+      ]
+    },
+    "Sabina Park, Kingston": {
+      "lat": 17.98,
+      "lon": -76.78,
+      "city": "Kingston",
+      "country": "West Indies",
+      "tz": "America/Jamaica",
+      "pitch": "pace",
+      "dew_risk": 0.45,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 10,
+      "par": {
+        "T20": 155,
+        "ODI": 252,
+        "Test": 290
+      },
+      "bat_first_win_pct": 50,
+      "aliases": [
+        "Sabina Park",
+        "Sabina Park, Kingston, Jamaica"
+      ]
+    },
+    "Dubai International Cricket Stadium": {
+      "lat": 25.047,
+      "lon": 55.219,
+      "city": "Dubai",
+      "country": "UAE",
+      "tz": "Asia/Dubai",
+      "pitch": "slow",
+      "dew_risk": 0.65,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 10,
+      "par": {
+        "T20": 160,
+        "ODI": 262,
+        "Test": 310
+      },
+      "bat_first_win_pct": 43,
+      "aliases": [
+        "Dubai International Cricket Stadium, Dubai",
+        "Dubai Sports City"
+      ]
+    },
+    "Sharjah Cricket Stadium": {
+      "lat": 25.3286,
+      "lon": 55.42,
+      "city": "Sharjah",
+      "country": "UAE",
+      "tz": "Asia/Dubai",
+      "pitch": "spin",
+      "dew_risk": 0.6,
+      "floodlights": true,
+      "boundary": "small",
+      "altitude_m": 10,
+      "par": {
+        "T20": 155,
+        "ODI": 250,
+        "Test": 300
+      },
+      "bat_first_win_pct": 45,
+      "aliases": [
+        "Sharjah Cricket Association Stadium",
+        "Sharjah Cricket Stadium, Sharjah"
+      ]
+    },
+    "Sheikh Zayed Stadium, Abu Dhabi": {
+      "lat": 24.42,
+      "lon": 54.53,
+      "city": "Abu Dhabi",
+      "country": "UAE",
+      "tz": "Asia/Dubai",
+      "pitch": "balanced",
+      "dew_risk": 0.6,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 15,
+      "par": {
+        "T20": 158,
+        "ODI": 258,
+        "Test": 305
+      },
+      "bat_first_win_pct": 46,
+      "aliases": [
+        "Sheikh Zayed Stadium",
+        "Zayed Cricket Stadium, Abu Dhabi"
+      ]
+    },
+    "The Rose Bowl, Southampton": {
+      "lat": 50.9247,
+      "lon": -1.3219,
+      "city": "Southampton",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "balanced",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "large",
+      "altitude_m": 40,
+      "par": {
+        "T20": 175,
+        "ODI": 275,
+        "Test": 315
+      },
+      "bat_first_win_pct": 49,
+      "aliases": [
+        "The Rose Bowl",
+        "Utilita Bowl",
+        "Ageas Bowl",
+        "The Ageas Bowl, Southampton"
+      ]
+    },
+    "College Ground, Cheltenham": {
+      "lat": 51.906,
+      "lon": -2.08,
+      "city": "Cheltenham",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "spin",
+      "dew_risk": 0.3,
+      "floodlights": false,
+      "boundary": "small",
+      "altitude_m": 70,
+      "par": {
+        "T20": 180,
+        "ODI": 270,
+        "Test": 300
+      },
+      "bat_first_win_pct": 50,
+      "aliases": [
+        "College Ground",
+        "Cheltenham College Ground"
+      ]
+    },
+    "County Ground, Bristol": {
+      "lat": 51.477,
+      "lon": -2.602,
+      "city": "Bristol",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "balanced",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 20,
+      "par": {
+        "T20": 172,
+        "ODI": 278,
+        "Test": 310
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "Bristol County Ground",
+        "Seat Unique Stadium"
+      ]
+    },
+    "County Ground, Taunton": {
+      "lat": 51.018,
+      "lon": -3.101,
+      "city": "Taunton",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "flat",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "small",
+      "altitude_m": 10,
+      "par": {
+        "T20": 195,
+        "ODI": 300,
+        "Test": 340
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "The Cooper Associates County Ground",
+        "Taunton"
+      ]
+    },
+    "County Ground, Chelmsford": {
+      "lat": 51.74,
+      "lon": 0.472,
+      "city": "Chelmsford",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "spin",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 25,
+      "par": {
+        "T20": 175,
+        "ODI": 280,
+        "Test": 320
+      },
+      "bat_first_win_pct": 50,
+      "aliases": [
+        "The Cloud County Ground",
+        "Chelmsford"
+      ]
+    },
+    "New Road, Worcester": {
+      "lat": 52.19,
+      "lon": -2.225,
+      "city": "Worcester",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "balanced",
+      "dew_risk": 0.35,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 18,
+      "par": {
+        "T20": 178,
+        "ODI": 285,
+        "Test": 320
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "New Road",
+        "Blackfinch New Road"
+      ]
+    },
+    "Sophia Gardens, Cardiff": {
+      "lat": 51.4816,
+      "lon": -3.19,
+      "city": "Cardiff",
+      "country": "Wales",
+      "tz": "Europe/London",
+      "pitch": "slow",
+      "dew_risk": 0.35,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 10,
+      "par": {
+        "T20": 168,
+        "ODI": 270,
+        "Test": 305
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "Sophia Gardens",
+        "Cardiff Wales Stadium",
+        "Sophia Gardens, Cardiff, Wales"
+      ]
+    },
+    "Riverside Ground, Chester-le-Street": {
+      "lat": 54.77,
+      "lon": -1.58,
+      "city": "Chester-le-Street",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "pace",
+      "dew_risk": 0.35,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 45,
+      "par": {
+        "T20": 165,
+        "ODI": 265,
+        "Test": 300
+      },
+      "bat_first_win_pct": 46,
+      "aliases": [
+        "Riverside Ground",
+        "The Riverside",
+        "Seat Unique Riverside"
+      ]
+    },
+    "Grace Road, Leicester": {
+      "lat": 52.618,
+      "lon": -1.12,
+      "city": "Leicester",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "balanced",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 60,
+      "par": {
+        "T20": 172,
+        "ODI": 272,
+        "Test": 310
+      },
+      "bat_first_win_pct": 49,
+      "aliases": [
+        "Grace Road",
+        "Uptonsteel County Ground"
+      ]
+    },
+    "County Ground, Northampton": {
+      "lat": 52.24,
+      "lon": -0.888,
+      "city": "Northampton",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "balanced",
+      "dew_risk": 0.3,
+      "floodlights": true,
+      "boundary": "small",
+      "altitude_m": 65,
+      "par": {
+        "T20": 180,
+        "ODI": 280,
+        "Test": 315
+      },
+      "bat_first_win_pct": 48,
+      "aliases": [
+        "The County Ground, Northampton",
+        "Wantage Road"
+      ]
+    },
+    "County Ground, Derby": {
+      "lat": 52.925,
+      "lon": -1.462,
+      "city": "Derby",
+      "country": "England",
+      "tz": "Europe/London",
+      "pitch": "green",
+      "dew_risk": 0.32,
+      "floodlights": true,
+      "boundary": "medium",
+      "altitude_m": 45,
+      "par": {
+        "T20": 170,
+        "ODI": 268,
+        "Test": 305
+      },
+      "bat_first_win_pct": 47,
+      "aliases": [
+        "The Incora County Ground",
+        "Derby County Ground"
+      ]
+    }
+  }
+}
